@@ -28,3 +28,9 @@
 		break
 	    console.log(n)
 	}
+
+## Destructuring Assignment
+
+    var list = [ 1, 2, 3 ]
+    var [ a, , b ] = list
+    [ b, a ] = [ a, b ]
