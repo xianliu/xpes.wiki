@@ -14,17 +14,17 @@ The ES6 module standard has two parts:
 Declarative syntax (for importing and exporting)
 Programmatic loader API: to configure how modules are loaded and to conditionally load modules
 
-	// --file.js--
-	function getJSON(url, callback) {
-	  let xhr = new XMLHttpRequest();
-	  xhr.onload = function () { 
-	    callback(this.responseText) 
-	  };
-	  xhr.open("GET", url, true);
-	  xhr.send();
-	}
+    // --file.js--
+    function getJSON(url, callback) {
+            let xhr = new XMLHttpRequest();
+            xhr.onload = function () { 
+            callback(this.responseText) 
+        };
+        xhr.open("GET", url, true);
+        xhr.send();
+    }
         
-        // --main.js--
-	export function getUsefulContents(url, callback) {
-	  getJSON(url, data => callback(JSON.parse(data)));
-	}
+    // --main.js--
+    export function getUsefulContents(url, callback) {
+        getJSON(url, data => callback(JSON.parse(data)));
+    }
